@@ -1,7 +1,7 @@
 - 👋 Hi, I’m Prateek!
-- 👀 I’m interested in java coding.
-- 🌱 I’m currently learning java.
-- 💞️ I’m looking to collaborate on java projects.
+- 👀 I’m interested in GenAI.
+- 🌱 I’m currently learning Gen AI.
+- 💞️ I’m looking to collaborate on java, GenAI projects.
 
 
 <!---
